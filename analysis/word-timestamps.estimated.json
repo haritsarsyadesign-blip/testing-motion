@@ -1,0 +1,912 @@
+{
+  "note": "Estimated word timings from supplied phrase intervals; selected silence boundaries refined. Not forced alignment.",
+  "phrases": [
+    {
+      "id": 0,
+      "start": 0.38,
+      "end": 1.5,
+      "text": "Welcome to the masterclass.",
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0.38,
+          "end": 0.688
+        },
+        {
+          "word": "to",
+          "start": 0.688,
+          "end": 0.903
+        },
+        {
+          "word": "the",
+          "start": 0.903,
+          "end": 1.141
+        },
+        {
+          "word": "masterclass.",
+          "start": 1.141,
+          "end": 1.5
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.5,
+      "end": 3.2,
+      "text": "This masterclass is all about",
+      "words": [
+        {
+          "word": "This",
+          "start": 1.5,
+          "end": 1.827
+        },
+        {
+          "word": "masterclass",
+          "start": 1.827,
+          "end": 2.279
+        },
+        {
+          "word": "is",
+          "start": 2.279,
+          "end": 2.55
+        },
+        {
+          "word": "all",
+          "start": 2.55,
+          "end": 2.851
+        },
+        {
+          "word": "about",
+          "start": 2.851,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.2,
+      "end": 5.5,
+      "text": "how to build a successful coaching practice,",
+      "words": [
+        {
+          "word": "how",
+          "start": 3.2,
+          "end": 3.488
+        },
+        {
+          "word": "to",
+          "start": 3.488,
+          "end": 3.747
+        },
+        {
+          "word": "build",
+          "start": 3.747,
+          "end": 4.082
+        },
+        {
+          "word": "a",
+          "start": 4.082,
+          "end": 4.303
+        },
+        {
+          "word": "successful",
+          "start": 4.303,
+          "end": 4.723
+        },
+        {
+          "word": "coaching",
+          "start": 4.723,
+          "end": 5.111
+        },
+        {
+          "word": "practice,",
+          "start": 5.111,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.5,
+      "end": 6.99,
+      "text": "and I'm really excited to be sharing it with you.",
+      "words": [
+        {
+          "word": "and",
+          "start": 5.5,
+          "end": 5.642
+        },
+        {
+          "word": "I'm",
+          "start": 5.642,
+          "end": 5.77
+        },
+        {
+          "word": "really",
+          "start": 5.77,
+          "end": 5.944
+        },
+        {
+          "word": "excited",
+          "start": 5.944,
+          "end": 6.127
+        },
+        {
+          "word": "to",
+          "start": 6.127,
+          "end": 6.255
+        },
+        {
+          "word": "be",
+          "start": 6.255,
+          "end": 6.383
+        },
+        {
+          "word": "sharing",
+          "start": 6.383,
+          "end": 6.566
+        },
+        {
+          "word": "it",
+          "start": 6.566,
+          "end": 6.694
+        },
+        {
+          "word": "with",
+          "start": 6.694,
+          "end": 6.848
+        },
+        {
+          "word": "you.",
+          "start": 6.848,
+          "end": 6.99
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7.243,
+      "end": 8.94,
+      "text": "My name is Eric Edmonds,",
+      "words": [
+        {
+          "word": "My",
+          "start": 7.243,
+          "end": 7.533
+        },
+        {
+          "word": "name",
+          "start": 7.533,
+          "end": 7.883
+        },
+        {
+          "word": "is",
+          "start": 7.883,
+          "end": 8.173
+        },
+        {
+          "word": "Eric",
+          "start": 8.173,
+          "end": 8.524
+        },
+        {
+          "word": "Edmonds,",
+          "start": 8.524,
+          "end": 8.94
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 9.34,
+      "end": 10.174,
+      "text": "I'll be your host,",
+      "words": [
+        {
+          "word": "I'll",
+          "start": 9.34,
+          "end": 9.545
+        },
+        {
+          "word": "be",
+          "start": 9.545,
+          "end": 9.729
+        },
+        {
+          "word": "your",
+          "start": 9.729,
+          "end": 9.952
+        },
+        {
+          "word": "host,",
+          "start": 9.952,
+          "end": 10.174
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 10.74,
+      "end": 11.75,
+      "text": "and here's why I'm excited.",
+      "words": [
+        {
+          "word": "and",
+          "start": 10.74,
+          "end": 10.929
+        },
+        {
+          "word": "here's",
+          "start": 10.929,
+          "end": 11.148
+        },
+        {
+          "word": "why",
+          "start": 11.148,
+          "end": 11.337
+        },
+        {
+          "word": "I'm",
+          "start": 11.337,
+          "end": 11.506
+        },
+        {
+          "word": "excited.",
+          "start": 11.506,
+          "end": 11.75
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 11.75,
+      "end": 13.05,
+      "text": "Because if you're here right now,",
+      "words": [
+        {
+          "word": "Because",
+          "start": 11.75,
+          "end": 12.004
+        },
+        {
+          "word": "if",
+          "start": 12.004,
+          "end": 12.182
+        },
+        {
+          "word": "you're",
+          "start": 12.182,
+          "end": 12.41
+        },
+        {
+          "word": "here",
+          "start": 12.41,
+          "end": 12.624
+        },
+        {
+          "word": "right",
+          "start": 12.624,
+          "end": 12.853
+        },
+        {
+          "word": "now,",
+          "start": 12.853,
+          "end": 13.05
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 13.05,
+      "end": 14.7,
+      "text": "it means that you're curious or intrigued",
+      "words": [
+        {
+          "word": "it",
+          "start": 13.05,
+          "end": 13.238
+        },
+        {
+          "word": "means",
+          "start": 13.238,
+          "end": 13.48
+        },
+        {
+          "word": "that",
+          "start": 13.48,
+          "end": 13.707
+        },
+        {
+          "word": "you're",
+          "start": 13.707,
+          "end": 13.949
+        },
+        {
+          "word": "curious",
+          "start": 13.949,
+          "end": 14.219
+        },
+        {
+          "word": "or",
+          "start": 14.219,
+          "end": 14.407
+        },
+        {
+          "word": "intrigued",
+          "start": 14.407,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 14.7,
+      "end": 16.09,
+      "text": "about either growing your existing coaching practice",
+      "words": [
+        {
+          "word": "about",
+          "start": 14.7,
+          "end": 14.883
+        },
+        {
+          "word": "either",
+          "start": 14.883,
+          "end": 15.077
+        },
+        {
+          "word": "growing",
+          "start": 15.077,
+          "end": 15.28
+        },
+        {
+          "word": "your",
+          "start": 15.28,
+          "end": 15.452
+        },
+        {
+          "word": "existing",
+          "start": 15.452,
+          "end": 15.664
+        },
+        {
+          "word": "coaching",
+          "start": 15.664,
+          "end": 15.877
+        },
+        {
+          "word": "practice",
+          "start": 15.877,
+          "end": 16.09
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 16.4,
+      "end": 18,
+      "text": "or starting one.",
+      "words": [
+        {
+          "word": "or",
+          "start": 16.4,
+          "end": 16.843
+        },
+        {
+          "word": "starting",
+          "start": 16.843,
+          "end": 17.507
+        },
+        {
+          "word": "one.",
+          "start": 17.507,
+          "end": 18
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 18,
+      "end": 19.2,
+      "text": "And that tells me something.",
+      "words": [
+        {
+          "word": "And",
+          "start": 18,
+          "end": 18.216
+        },
+        {
+          "word": "that",
+          "start": 18.216,
+          "end": 18.451
+        },
+        {
+          "word": "tells",
+          "start": 18.451,
+          "end": 18.702
+        },
+        {
+          "word": "me",
+          "start": 18.702,
+          "end": 18.897
+        },
+        {
+          "word": "something.",
+          "start": 18.897,
+          "end": 19.2
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 19.2,
+      "end": 21.09,
+      "text": "It tells me that you and I have something in common,",
+      "words": [
+        {
+          "word": "It",
+          "start": 19.2,
+          "end": 19.349
+        },
+        {
+          "word": "tells",
+          "start": 19.349,
+          "end": 19.541
+        },
+        {
+          "word": "me",
+          "start": 19.541,
+          "end": 19.689
+        },
+        {
+          "word": "that",
+          "start": 19.689,
+          "end": 19.869
+        },
+        {
+          "word": "you",
+          "start": 19.869,
+          "end": 20.034
+        },
+        {
+          "word": "and",
+          "start": 20.034,
+          "end": 20.2
+        },
+        {
+          "word": "I",
+          "start": 20.2,
+          "end": 20.327
+        },
+        {
+          "word": "have",
+          "start": 20.327,
+          "end": 20.506
+        },
+        {
+          "word": "something",
+          "start": 20.506,
+          "end": 20.738
+        },
+        {
+          "word": "in",
+          "start": 20.738,
+          "end": 20.887
+        },
+        {
+          "word": "common,",
+          "start": 20.887,
+          "end": 21.09
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 21.09,
+      "end": 22.257,
+      "text": "and that is that you like to help people,",
+      "words": [
+        {
+          "word": "and",
+          "start": 21.09,
+          "end": 21.215
+        },
+        {
+          "word": "that",
+          "start": 21.215,
+          "end": 21.35
+        },
+        {
+          "word": "is",
+          "start": 21.35,
+          "end": 21.462
+        },
+        {
+          "word": "that",
+          "start": 21.462,
+          "end": 21.597
+        },
+        {
+          "word": "you",
+          "start": 21.597,
+          "end": 21.722
+        },
+        {
+          "word": "like",
+          "start": 21.722,
+          "end": 21.857
+        },
+        {
+          "word": "to",
+          "start": 21.857,
+          "end": 21.969
+        },
+        {
+          "word": "help",
+          "start": 21.969,
+          "end": 22.104
+        },
+        {
+          "word": "people,",
+          "start": 22.104,
+          "end": 22.257
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 22.575,
+      "end": 25.2,
+      "text": "that you want to help people have better results,",
+      "words": [
+        {
+          "word": "that",
+          "start": 22.575,
+          "end": 22.86
+        },
+        {
+          "word": "you",
+          "start": 22.86,
+          "end": 23.123
+        },
+        {
+          "word": "want",
+          "start": 23.123,
+          "end": 23.408
+        },
+        {
+          "word": "to",
+          "start": 23.408,
+          "end": 23.645
+        },
+        {
+          "word": "help",
+          "start": 23.645,
+          "end": 23.93
+        },
+        {
+          "word": "people",
+          "start": 23.93,
+          "end": 24.253
+        },
+        {
+          "word": "have",
+          "start": 24.253,
+          "end": 24.538
+        },
+        {
+          "word": "better",
+          "start": 24.538,
+          "end": 24.861
+        },
+        {
+          "word": "results,",
+          "start": 24.861,
+          "end": 25.2
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 25.2,
+      "end": 26.1,
+      "text": "better performance,",
+      "words": [
+        {
+          "word": "better",
+          "start": 25.2,
+          "end": 25.605
+        },
+        {
+          "word": "performance,",
+          "start": 25.605,
+          "end": 26.1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 26.447,
+      "end": 27.3,
+      "text": "maybe in their business,",
+      "words": [
+        {
+          "word": "maybe",
+          "start": 26.447,
+          "end": 26.664
+        },
+        {
+          "word": "in",
+          "start": 26.664,
+          "end": 26.832
+        },
+        {
+          "word": "their",
+          "start": 26.832,
+          "end": 27.048
+        },
+        {
+          "word": "business,",
+          "start": 27.048,
+          "end": 27.3
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 27.3,
+      "end": 28.7,
+      "text": "maybe in their health and fitness,",
+      "words": [
+        {
+          "word": "maybe",
+          "start": 27.3,
+          "end": 27.541
+        },
+        {
+          "word": "in",
+          "start": 27.541,
+          "end": 27.728
+        },
+        {
+          "word": "their",
+          "start": 27.728,
+          "end": 27.969
+        },
+        {
+          "word": "health",
+          "start": 27.969,
+          "end": 28.224
+        },
+        {
+          "word": "and",
+          "start": 28.224,
+          "end": 28.432
+        },
+        {
+          "word": "fitness,",
+          "start": 28.432,
+          "end": 28.7
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 28.7,
+      "end": 29.7,
+      "text": "maybe in their relationship",
+      "words": [
+        {
+          "word": "maybe",
+          "start": 28.7,
+          "end": 28.943
+        },
+        {
+          "word": "in",
+          "start": 28.943,
+          "end": 29.132
+        },
+        {
+          "word": "their",
+          "start": 29.132,
+          "end": 29.375
+        },
+        {
+          "word": "relationship",
+          "start": 29.375,
+          "end": 29.7
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 29.836,
+      "end": 30.8,
+      "text": "or in their parenting style.",
+      "words": [
+        {
+          "word": "or",
+          "start": 29.836,
+          "end": 29.993
+        },
+        {
+          "word": "in",
+          "start": 29.993,
+          "end": 30.15
+        },
+        {
+          "word": "their",
+          "start": 30.15,
+          "end": 30.352
+        },
+        {
+          "word": "parenting",
+          "start": 30.352,
+          "end": 30.597
+        },
+        {
+          "word": "style.",
+          "start": 30.597,
+          "end": 30.8
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 30.8,
+      "end": 31.3,
+      "text": "Ultimately,",
+      "words": [
+        {
+          "word": "Ultimately,",
+          "start": 30.8,
+          "end": 31.3
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 31.3,
+      "end": 32,
+      "text": "what you want to do",
+      "words": [
+        {
+          "word": "what",
+          "start": 31.3,
+          "end": 31.453
+        },
+        {
+          "word": "you",
+          "start": 31.453,
+          "end": 31.594
+        },
+        {
+          "word": "want",
+          "start": 31.594,
+          "end": 31.747
+        },
+        {
+          "word": "to",
+          "start": 31.747,
+          "end": 31.873
+        },
+        {
+          "word": "do",
+          "start": 31.873,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 32,
+      "end": 33.161,
+      "text": "is help people have a better quality of life.",
+      "words": [
+        {
+          "word": "is",
+          "start": 32,
+          "end": 32.109
+        },
+        {
+          "word": "help",
+          "start": 32.109,
+          "end": 32.241
+        },
+        {
+          "word": "people",
+          "start": 32.241,
+          "end": 32.39
+        },
+        {
+          "word": "have",
+          "start": 32.39,
+          "end": 32.521
+        },
+        {
+          "word": "a",
+          "start": 32.521,
+          "end": 32.615
+        },
+        {
+          "word": "better",
+          "start": 32.615,
+          "end": 32.764
+        },
+        {
+          "word": "quality",
+          "start": 32.764,
+          "end": 32.92
+        },
+        {
+          "word": "of",
+          "start": 32.92,
+          "end": 33.029
+        },
+        {
+          "word": "life.",
+          "start": 33.029,
+          "end": 33.161
+        }
+      ]
+    }
+  ],
+  "cues": [
+    [
+      0.78,
+      "bright"
+    ],
+    [
+      3.2,
+      "whoosh"
+    ],
+    [
+      4.18,
+      "impact"
+    ],
+    [
+      7.8,
+      "tick"
+    ],
+    [
+      14.7,
+      "whoosh"
+    ],
+    [
+      16.4,
+      "tick"
+    ],
+    [
+      19.8,
+      "bright"
+    ],
+    [
+      23.7,
+      "impact"
+    ],
+    [
+      25.2,
+      "tick"
+    ],
+    [
+      26.447,
+      "whoosh"
+    ],
+    [
+      27.3,
+      "tick"
+    ],
+    [
+      28.7,
+      "tick"
+    ],
+    [
+      29.836,
+      "tick"
+    ],
+    [
+      32,
+      "bright"
+    ]
+  ]
+}
